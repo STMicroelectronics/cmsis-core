@@ -5,7 +5,7 @@
 
 ## Overview
 
-This repository is **cloned** from ARM Limited, strictly compatible. It provides a **subset** of the [CMSIS_5/CMSIS](https://github.com/ARM-software/CMSIS_5/tree/develop/CMSIS) directory, providing a standardized set of header files, startup code, and core access functions that enable initialization, configuration, and control of ARM Cortex processor features.
+This repository is **cloned** from ARM Limited, strictly compatible. It provides a **subset** of the [CMSIS_6/CMSIS](https://github.com/ARM-software/CMSIS_6/tree/main/CMSIS) directory, providing a standardized set of header files, startup code, and core access functions that enable initialization, configuration, and control of ARM Cortex processor features.
 
 > [!NOTE]
 > Some subdirectories like `./CMSIS/DAP` or `./CMSIS/DoxyGen` have been discarded as not used in the STM32Cube firmware. The `./CMSIS/Driver` subdirectory has also been discarded as it should be replaced by a `../STM32XXxx_HAL_Driver` directory in the complete file tree of a firmware.
@@ -34,4 +34,4 @@ Please refer to the **release note** in the firmware repository for the STM32 se
 
 ## Feedback and contributions
 
-Please refer to the [CONTRIBUTING.md](CONTRIBUTING.md) guide.
+We value and appreciate feedback and contributions from the community. Please refer to the [CONTRIBUTING.md](CONTRIBUTING.md) file for details on how to participate effectively.

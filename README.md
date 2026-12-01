@@ -1,6 +1,6 @@
 # STM32Cube CMSIS Core Interface MCU Software Component
 
-![tag](https://img.shields.io/badge/tag-6.3.0-brightgreen.svg)
+![tag](https://img.shields.io/badge/tag-6.4.0-brightgreen.svg)
 [![offer](https://img.shields.io/badge/stm32cube_mcu_offer-browse-orange.svg)](https://github.com/STMicroelectronics/STM32Cube_MCU_Overall_Offer)
 
 ## Overview
